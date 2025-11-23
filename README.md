@@ -49,9 +49,9 @@ the speech music.
 ### **Song upload and editor**
 
 -   Upload an MP3 file or edit a current song profile\
--   Add timestamps for each section\
--   Text box to show lyrics for each section\
--   Save song and profile
+-   Let the user add time stamps, breaking the song into sections: eg. 0.00-0.50 Just words, the stakes, the fight, the swell, the message, the chant
+-   Let the user paste in the speech text into a box below each section. This will be shown for that section during the game.\
+-   Save song and profile. There is also the ability to go back and edit this.
 
 ### **UI**
 
