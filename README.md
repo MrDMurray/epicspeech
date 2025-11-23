@@ -55,11 +55,14 @@ the speech music.
 
 ### **UI**
 
--   Graph of amplitude\
--   Instructions\
--   Pitch display\
--   Main placeholder box\
--   Bottom box for lyrics
+-   Top of UI has 3 rectangular boxes.
+-   First box is a graph of amplitude. Second box prompts user with instructions. Third box shows the pitch of the voice
+-   Main screen will be a box (placeholder image). 
+-   The bottom rectangular box contains lyrics for the speech
+
+
+
+
 
 ### **Main mechanics**
 
@@ -70,25 +73,28 @@ within the amplitude box.
 
 ### Idea 1 --- LLM speech generator
 
-    0.00–0.20 Just words
-    0.20–0.50 The Stakes
-    0.50–1.20 The Fight
+    0.00–0.20 Just words: We we are. Why we’ve come.
+    0.20–0.50 The Stakes: How hard it will be
+    0.50–1.20 The Fight: We will look back on this day
 
 ### Idea 2 --- Speech recording
 
-Record speech via microphone.
+Record your epic speech using your microphone for playback
 
 ### Idea 3 --- Character animation
 
-Helmet character moves before an army.
+A character wearing a helmet that rides left and right before an army of soldiers with the arrow keys holding up their sword with spacebar
+
 
 ### Idea 4 --- Chorus generator
 
-Generate chanting snippet from "THESE THREE WORDS".
+The “THESE THREE WORDS” from the lyrics are sent to elevenlabs to generate a snippet of audio. This is used to create a chorus of chanting. Eg. WE WILL FISH!
+
 
 ### Idea 5 --- Minion mode
 
-Player can speak gibberish that matches tone.
+Minion! Once the player realises they don’t have to get the words right, just the tone, they can speak sim speak or minion into the microphone. 
+
 
 ## Famous Speeches From Movies
 
