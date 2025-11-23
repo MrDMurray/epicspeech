@@ -1,2 +1,96 @@
-# epicspeech
-Give your soldiers a rousing speech to epic music
+# **epicspeech**
+
+Give your soldiers a rousing speech to epic music.
+
+## **The goal**
+
+Keep your voice volume within the amplitude bands during each part of
+the speech music.
+
+## **Parts of a speech**
+
+*(not always in this order)*
+
+1.  **Just words**\
+    We we are. Why we've come. Before the music kicks in\
+    **\[Volume 1--10 to calibrate microphone levels\]**
+
+2.  **The Stakes**\
+    How hard it will be (barely audible strings or piano notes, minor
+    turning major)\
+    **\[Volume 2--3\]**
+
+3.  **The Fight**\
+    We will look back on this day (more bass, sweeping strings or
+    trumpets building, marching drums)\
+    **\[Volume 4--6\]**
+
+4.  **The Swell**\
+    Building to the crescendo (music volume swells up)\
+    **\[Volume 5--8\]**
+
+5.  **The Message**\
+    THESE THREE WORDS (timpani crash, chorus of the music)\
+    **\[Volume 8--10\]**
+
+6.  **The Chant**\
+    Crowd repeats the words; music hits a peak, crowd noise goes wild.
+
+7.  **The Teary Moment**\
+    Music fades, the clouds of strings part to let the final words land\
+    **\[Volume 2--5\]**
+
+8.  **Score Display**\
+    Show the player's score, let them enter their name, and show other
+    high scores.
+
+## **Backend Mechanics**
+
+### **Song upload and editor**
+
+-   Upload an MP3 file or edit a current song profile\
+-   Add timestamps for each section\
+-   Text box to show lyrics for each section\
+-   Save song and profile
+
+### **UI**
+
+-   Graph of amplitude\
+-   Instructions\
+-   Pitch display\
+-   Main placeholder box\
+-   Bottom box for lyrics
+
+### **Main mechanics**
+
+Player score is calculated based on how long they keep their voice
+within the amplitude box.
+
+## **Future Feature Ideas**
+
+### Idea 1 --- LLM speech generator
+
+    0.00–0.20 Just words
+    0.20–0.50 The Stakes
+    0.50–1.20 The Fight
+
+### Idea 2 --- Speech recording
+
+Record speech via microphone.
+
+### Idea 3 --- Character animation
+
+Helmet character moves before an army.
+
+### Idea 4 --- Chorus generator
+
+Generate chanting snippet from "THESE THREE WORDS".
+
+### Idea 5 --- Minion mode
+
+Player can speak gibberish that matches tone.
+
+## Famous Speeches From Movies
+
+Required watching: **40 Inspirational Speeches in 2 Minutes**\
+https://www.youtube.com/watch?v=d6wRkzCW5qI
